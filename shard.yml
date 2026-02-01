@@ -1,0 +1,13 @@
+name: amqp_via_unix_sockets
+version: 0.1.0
+
+authors:
+  - Anatoly Chernov <chertoly@gmail.com>
+
+targets:
+  amqp_via_unix_sockets:
+    main: src/amqp_via_unix_sockets.cr
+
+crystal: '>= 1.18.2'
+
+license: MIT
