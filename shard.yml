@@ -8,6 +8,10 @@ targets:
   amqp_via_unix_sockets:
     main: src/amqp_via_unix_sockets.cr
 
+dependencies:
+  amqp-client:
+    github: cloudamqp/amqp-client.cr
+
 crystal: '>= 1.18.2'
 
 license: MIT

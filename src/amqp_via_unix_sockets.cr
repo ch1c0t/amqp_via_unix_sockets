@@ -1,6 +1,9 @@
-# TODO: Write documentation for `AmqpViaUnixSockets`
-module AmqpViaUnixSockets
-  VERSION = "0.1.0"
+require "path"
+require "amqp-client"
 
-  # TODO: Put your code here
+path = Path.home / ".local/share/lavinmq/amqp.sock"
+p path
+
+AMQP::Client.start host: path.to_s do |c|
+  p c
 end
